@@ -1,29 +1,3 @@
 {
-  "tasks": [
-    {
-      "title": "12356",
-      "completed": true,
-      "id": 1
-    },
-    {
-      "title": "456",
-      "completed": true,
-      "id": 2
-    },
-    {
-      "title": "789",
-      "completed": true,
-      "id": 3
-    },
-    {
-      "title": "012",
-      "completed": false,
-      "id": 4
-    },
-    {
-      "title": "345",
-      "completed": false,
-      "id": 5
-    }
-  ]
+  "tasks": []
 }
